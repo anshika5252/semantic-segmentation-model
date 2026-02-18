@@ -1,0 +1,53 @@
+<body>
+<link rel="stylesheet" href="styles.css">
+<header>
+    <h1>🌿 Desert Semantic Segmentation</h1>
+    <p>AI-powered pixel-level desert scene understanding</p>
+</header>
+
+<section class="upload-card">
+    <h2>Upload Desert Image</h2>
+    <input type="file" id="imageUpload">
+    <button onclick="sendImage()">Segment Image</button>
+    </section>
+
+<section class="results">
+    <div class="image-box">
+        <h3>Original Image</h3>
+        <img id="originalImage" src="" alt="" style="width:100%; display:none;">
+        <div id="origPlaceholder" class="placeholder">No Image</div>
+    </div>
+
+    <div class="image-box">
+        <h3>Prediction Mask</h3>
+        <img id="predictionImage" src="" alt="" style="width:100%; display:none;">
+        <div id="predPlaceholder" class="placeholder">No Prediction</div>
+    </div>
+
+    <div class="image-box">
+        <h3>Overlay View</h3>
+        <img id="overlayImage" src="" alt="" style="width:100%; display:none;">
+        <div id="overPlaceholder" class="placeholder">No Overlay</div>
+    </div>
+</section>
+
+<section class="metrics">
+    <h2>Model Performance</h2>
+    <div id="iouScoreDisplay" class="iou">IoU Score: --</div>
+
+    <div class="class-table">
+        <div><span>Trees</span><span>--</span></div>
+        <div><span>Lush Bushes</span><span>--</span></div>
+        <div><span>Dry Grass</span><span>--</span></div>
+        <div><span>Rocks</span><span>--</span></div>
+        <div><span>Sky</span><span>--</span></div>
+        <div><span>Desert</span><span>--</span></div>
+    </div>
+</section>
+
+<footer>
+    Startathon 2026 | AI Engineering Team
+</footer>
+
+<script src="script.js"></script>
+</body>
